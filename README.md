@@ -1,5 +1,5 @@
-# Edge of Stochastic Stability (EOSS)
-his repository contains the code accompanying the master's thesis "Edge of Stability for Neural Networks: Extending Current Research to Stochastic Adaptive Optimizers" by Jakob Fabian Rohner.
+# Edge of Stability for Stochastic Adaptive Optimizers
+This repository contains the code accompanying the master's thesis "Edge of Stability for Neural Networks: Extending Current Research to Stochastic Adaptive Optimizers" by Jakob Fabian Rohner.
 
 This project is an extension of the official research code for the paper [Edge of Stochastic Stability: Revisiting the Edge of Stability for SGD](https://arxiv.org/abs/2412.20553) by Arseniy Andreyev and Pierfrancesco Beneventano. While certain core modules are retained from the original repository, significant portions of the codebase have been heavily modified to support the specific experiments of this thesis. The code has also been adapted and optimized to run efficiently on local hardware environments.
 
